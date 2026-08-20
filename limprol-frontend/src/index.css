@@ -1,0 +1,5 @@
+/* src/index.css */
+/* Documentação: Importação das camadas essenciais do Tailwind CSS. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
